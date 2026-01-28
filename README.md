@@ -1,2 +1,2 @@
-# Pablo-LIma
+# Pablo-Lima
 Readme informacion personal
